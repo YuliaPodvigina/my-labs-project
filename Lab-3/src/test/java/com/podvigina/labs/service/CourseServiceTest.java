@@ -29,7 +29,7 @@ class CourseServiceTest {
     private CourseRepository repository;
 
     @InjectMocks
-    private CourseService service;
+    private CourseServiceImpl service;
 
     @Test
     void save_returnsIdFromEntity() {
