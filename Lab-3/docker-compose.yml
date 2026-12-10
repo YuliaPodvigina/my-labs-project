@@ -1,0 +1,15 @@
+services:
+  postgres:
+    image: postgres:18
+    container_name: lab3-postgres
+    environment:
+      POSTGRES_USER: course_user
+      POSTGRES_PASSWORD: course_password
+      POSTGRES_DB: courses_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - lab3-postgres-data:/var/lib/postgresql
+
+volumes:
+  lab3-postgres-data:
